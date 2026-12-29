@@ -1,0 +1,15 @@
+{
+  "name": "Runaway Groom (Novio a la Fuga)",
+  "short_name": "Novio a la Fuga",
+  "description": "Oskitar runs from Pauline the bride. Nobody ever escapes.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "any",
+  "background_color": "#2b1d3a",
+  "theme_color": "#2b1d3a",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
