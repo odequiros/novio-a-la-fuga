@@ -1,5 +1,5 @@
 // Novio a la Fuga — offline cache. Bump VERSION whenever a file changes.
-const VERSION = 'novio-v1';
+const VERSION = 'novio-v2';
 const FILES = ['./', './index.html', './manifest.webmanifest', './fonts/luckiest-guy.woff2',
                './icon-192.png', './icon-512.png', './apple-touch-icon.png'];
 self.addEventListener('install', e => {
