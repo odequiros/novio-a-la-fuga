@@ -12,6 +12,6 @@ connection (everything, including the font, is cached on the device).
 
 Controls: tap (or Space / ↑) to jump, tap again in the air for a double jump.
 
-When you change a file, bump `VERSION` in `sw.js` so phones pick up the new version.
+When you change a file, bump `VERSION` in `sw.js` (and rename icons if they change, since iPhones cache them hard).
 
 Live at: https://odequiros.github.io/novio-a-la-fuga/
